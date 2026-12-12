@@ -1,0 +1,18 @@
+<!-- 2 Buttons -->
+<div style="display: flex; gap: 12px; justify-content: center; margin-top: 20px;">
+
+  <!-- Button 1 - WhatsApp Channel -->
+  <a href="https://whatsapp.com/channel/0029VbE3dzC1iUxgYDO6DA23" 
+     target="_blank"
+     style="background-color: #25D366; color: white; padding: 12px 20px; border-radius: 12px; text-decoration: none; font-weight: bold;">
+     💓 Follow Stickers Channel 💓
+  </a>
+
+  <!-- Button 2 - APK Download -->
+  <a href="https://github.com/atequnar1-cell/Atuodrop-/releases/tag/latest-apk"
+     target="_blank"
+     style="background-color: #000000; color: white; padding: 12px 20px; border-radius: 12px; text-decoration: none; font-weight: bold;">
+     ⬇️ Download App
+  </a>
+
+</div>
